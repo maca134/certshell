@@ -20,7 +20,7 @@ RUN bun install --frozen-lockfile --production --filter api
 
 # Built from source: the v0.21.2 release binary has Go 1.27.1 / x/net 0.59.0 CVEs. Module versions are
 # checked against Go's checksum database. Bump SHOUTRRR/X_NET by hand; Dependabot bumps the Go image.
-FROM --platform=$BUILDPLATFORM golang:1.27.3-trixie@sha256:fbb7ae40b62ff8afe31662df570d39b4f5052ac32b90dae8e60d7657a20a74f4 AS shoutrrr
+FROM --platform=$BUILDPLATFORM golang:1.27.5-trixie@sha256:9e90ede802d84ae4c908cea5ebd9751386bd5c925d94e51c45b38844341e4e50 AS shoutrrr
 ARG TARGETOS TARGETARCH
 ARG SHOUTRRR=v0.21.2 X_NET=v0.62.0
 WORKDIR /build
